@@ -13,6 +13,7 @@
 [![wakatime](https://wakatime.com/badge/user/e21d0c4b-a99f-4ec9-9964-b7b16e9bee7f.svg)](https://wakatime.com/@e21d0c4b-a99f-4ec9-9964-b7b16e9bee7f)
 
 *Last 7 days*
+
 **Favorite model:** Opus 5.6        **Total tokens:** 15.8m
 
 ## Some of the things I do/have done
