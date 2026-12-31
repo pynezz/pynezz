@@ -22,13 +22,15 @@
 
 - ### [pynezz.dev](https://pynezz.dev) | [repo](https://github.com/pynezz/pynezz_com) - a markdown blogging site built from scratch in Go
 
-- ### [Word finder](https://word-finder-project-23.herokuapp.com/) - increase your vocabulary.
+- ### [TekstTV](txtv.no) - The good ol' text TV relaunched (not affiliated or endorsed by NRK) 
 
-- ### [Unsafe C functions checker](https://github.com/pynezz/python-unsafe-c-checker) - Find unsafe C functions in your source code
+- ### [Unsafe C functions checker](https://github.com/pynezz/python-unsafe-c-checker) - Find forbidden C (which I used on my C-programming final)
 
-- ### [dnest](https://github.com/pynezz/dnest) - work in progress | Homemade EDR exploration written in Go
+- ### [Simple online event based idle game](https://pynezz.dev/apps/uptime) - Idle game with global events affecting all players simultaneously
 
 ### Scripts
+
+> From back during the initial meeting with code and programming
 
 - ### [b64 fileparser](https://github.com/pynezz/base64-file-parse) - Decode and find strings in base64 encoded file contents like pcap files
 
@@ -39,6 +41,3 @@
 # Statistics
 
 [![Pynezz Wakapi stats](https://github-readme-stats.vercel.app/api/wakatime?username=pynezz&api_domain=stats.segmentationviolation.com&bg_color=1A202C&title_color=2F855A&icon_color=2F855A&text_color=ffffff&custom_title=Wakapi%20Week%20Stats&layout=compact)](https://stats.segmentationviolation.com/)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pynezz&layout=compact&theme=dark&hide=ShaderLab&langs_count=10)](https://github.com/pynezz/pynezz)
-
